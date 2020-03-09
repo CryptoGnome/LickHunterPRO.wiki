@@ -35,3 +35,12 @@ Open CMD promopt then run these in the command line:
 
 **[Edit your Settings File!](https://github.com/CryptoGnome/LickHunterPRO/wiki/Settings)**
 
+
+### How to Start the Bot:
+
+Use the Included .bat file named _**Monitor**_ to launch the PM2 screen.
+
+Use the Included .bat file named _**Start Bot**_ to start the bot. 
+
+If you need to kill the bot use the Included .bat file named _**Stop Bot**_
+
