@@ -41,8 +41,11 @@ _binance_
 * qtum
 * iost
 
+**Auto Qty:**
 
-
+To enable use Percent Balance for buys & sells 
+you must set auto_qty to True, This will allow the bot to 
+automatically calculate your qty based of your balance
 
 
 
