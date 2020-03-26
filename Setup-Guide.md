@@ -1,21 +1,36 @@
 # Instalation
 
-First things First, visit [Binance Futures](https://www.binance.com/en/register?ref=LMFD8MJ5) and signup for an account if you habe not already, you can use an old binance account if you have one, all you need to do is open a futures account.
+**Step #1 - Create New Account**
 
-**Grab the Latest Release here:**
+_Use one of the links below to create a new account to be used with the bot._
+
+[Binance Futures](https://www.binance.com/en/register?ref=LMFD8MJ5) 
+
+[Bybit](https://www.bybit.com/app/exchange/BTCUSD?affiliate_id=767&language=en&group_id=645&group_type=1)
+
+<br>
+
+**Step #2 - Grab the Latest Release here:**
 
 https://github.com/CryptoGnome/LickHunterPRO/releases
 
-**Licence Keys:**
+<br>
 
-For the testing period you may use the key ```ALPHA``` for free access.
+**Step #3 - Licence Keys:**
 
+* For Binance Futures use ```ALPHA``` for free access.
 
-**HIGHLY RECOMMENDED - GET VPS!** 
+* For Bybit use your Bybit UID after registering with us.
+
+<br>
+
+**Step #4 - HIGHLY RECOMMENDED - Get a VPS to ensure uptime!** 
 
 https://github.com/CryptoGnome/Bybit-Bot/wiki/VPS
 
-**Install Node JS:**
+<br>
+
+**Step #5 - Install Node JS:**
 
 https://nodejs.org/dist/v12.8.0/node-v12.8.0-x64.msi
 
@@ -32,9 +47,13 @@ Open CMD promopt then run these in the command line:
 - npm install pm2 -g
 - pm2 update
 
+<br>
+
+**Step #6 - Bot Configuration**
 
 **[Edit your Settings File!](https://github.com/CryptoGnome/LickHunterPRO/wiki/Settings)**
 
+<br>
 
 ### How to Start the Bot:
 
