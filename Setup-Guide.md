@@ -4,7 +4,7 @@
 
 _Use one of the links below to create a new account to be used with the bot._
 
-[Binance Futures](https://www.binance.com/en/register?ref=LMFD8MJ5) 
+[Binance Futures](https://www.binance.com/en/futures/ref/cryptognome) 
 
 [Bybit](https://www.bybit.com/app/exchange/BTCUSD?affiliate_id=767&language=en&group_id=645&group_type=1)
 
