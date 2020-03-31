@@ -2,7 +2,7 @@
 
 **Step #1 - Create New Account**
 
-_Use one of the links below to create a new account to be used with the bot._
+_Use one of the links below to create a new account to be used with the bot. This helps keep the bot free, if you need to make a new account we highly recommend it or we will someday have to start charging to keep developing_
 
 [Binance Futures](https://www.binance.com/en/futures/ref/cryptognome) 
 
